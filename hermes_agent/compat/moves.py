@@ -116,4 +116,6 @@ MOVES: dict[str, str] = {
     "tools.file_operations_lint": "tools.builtin.files.lint",
     "tools.file_tools": "tools.builtin.files.tool",
     "tools.file_tools_write_guards": "tools.builtin.files.guards",
+    # Moved into agent/compaction by the compaction package move; the pinned tldr catalog plugin imports this one.
+    "agent.compaction_display": "agent.compaction.compaction_display",
 }
