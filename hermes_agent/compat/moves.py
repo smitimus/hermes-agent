@@ -118,4 +118,6 @@ MOVES: dict[str, str] = {
     "tools.file_tools_write_guards": "tools.builtin.files.guards",
     # Moved into agent/compaction by the compaction package move; the pinned tldr catalog plugin imports this one.
     "agent.compaction_display": "agent.compaction.compaction_display",
+    # Same move; the pinned talaria-webui catalog plugin imports these five names.
+    "agent.conversation_compression_manual": "agent.compaction.conversation_compression_manual",
 }
